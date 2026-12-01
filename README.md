@@ -2,7 +2,11 @@
 
 Aquesta és la web corporativa de FoodLogistic, una empresa fictícia dedicada a la distribució de productes alimentaris dins el mòdul *Projecte Intermodular*.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/XR0zx5NUu-I?si=1yG1X9sjLYwJo5sD" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<video controls width="640" preload="metadata">
+  <source src="https://youtu.be/KAIZGhev3QE?si=g0xgnGgeFvGBOA0D" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+
 
 ## Demostració
 
